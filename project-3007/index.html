@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CastNow IPTV | The Future of Streaming</title>
+  <meta name="description" content="Experience a new generation of IPTV streaming designed for speed, quality and immersion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="video-bg" aria-hidden="true">
+    <video id="bg-video" autoplay muted loop playsinline preload="auto">
+      <source src="assets/background.webm" type="video/webm">
+      <source src="assets/background.mp4" type="video/mp4">
+    </video>
+    <div class="video-vignette"></div>
+  </div>
+  <canvas id="particles"></canvas>
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+
+  <header class="topbar glass">
+    <div class="brand">CASTNOW<span>IPTV</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#journey">Journey</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Start Now</a>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <h1>The Future of Streaming Starts Here</h1>
+        <p class="lead">Experience a new generation of entertainment designed for speed, quality, and immersion.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Start the Experience</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section-shell reveal">
+      <div class="section-title">
+        <p class="eyebrow">Core Advantages</p>
+        <h2>Built for Premium Viewing</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card glass thematic-card" data-tilt style="--card-bg:url('assets/cards/ultra-fast.jpg');">
+          <h3>Ultra-Fast Streaming</h3>
+          <p>Optimized global servers for instant channel switching and smooth playback.</p>
+        </article>
+        <article class="feature-card glass thematic-card" data-tilt style="--card-bg:url('assets/cards/library.jpg');">
+          <h3>Massive Content Library</h3>
+          <p>25K+ live channels and 100K+ movies and series in one high-performance platform.</p>
+        </article>
+        <article class="feature-card glass thematic-card" data-tilt style="--card-bg:url('assets/cards/cinematic.jpg');">
+          <h3>Cinematic Experience</h3>
+          <p>4K-ready quality, immersive interface, and elegant controls across every session.</p>
+        </article>
+        <article class="feature-card glass thematic-card" data-tilt style="--card-bg:url('assets/cards/smart-reco.jpg');">
+          <h3>Smart Recommendations</h3>
+          <p>Find what to watch faster with intelligent discovery and clearer browsing paths.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="section-shell journey">
+      <article class="feature-card glass reveal thematic-card" data-tilt style="--card-bg:url('assets/cards/multi-device.jpg');">
+        <h3>Multi-Device Compatibility</h3>
+        <p>Smart TV, Android, iOS, Firestick, PC and Mac. One account, every screen.</p>
+      </article>
+      <article class="feature-card glass reveal thematic-card" data-tilt style="--card-bg:url('assets/cards/new-era.jpg');">
+        <h3>A New Era of Entertainment</h3>
+        <p>Step into a faster and cleaner streaming environment focused on clarity and control.</p>
+      </article>
+      <article class="feature-card glass reveal thematic-card" data-tilt style="--card-bg:url('assets/cards/unlimited.jpg');">
+        <h3>Unlimited Content</h3>
+        <p>From live sports to blockbuster releases, your library expands without limits.</p>
+      </article>
+      <article class="feature-card glass reveal thematic-card" data-tilt style="--card-bg:url('assets/cards/immersive.jpg');">
+        <h3>Cinematic Streaming Experience</h3>
+        <p>Premium visual quality meets fluid performance for a truly immersive session.</p>
+      </article>
+    </section>
+
+    <section class="section-shell code-over-offers reveal">
+      <aside class="hero-terminal" data-tilt aria-label="CastNow IPTV technical panel">
+        <p class="term-tag">CASTNOWIPTV_CODE</p>
+        <pre id="term-loop" class="term-body" aria-live="off"></pre>
+      </aside>
+    </section>
+
+    <section id="pricing" class="section-shell reveal">
+      <div class="section-title">
+        <p class="eyebrow">Offers</p>
+        <h2>Choose Your Premium Plan</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card glass" data-tilt>
+          <p class="plan">1 Month</p>
+          <p class="price"><span>EUR</span>11.99</p>
+          <ul>
+            <li>Instant activation</li>
+            <li>Full channel access</li>
+            <li>Multi-device support</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Get Started</a>
+        </article>
+        <article class="price-card glass popular" data-tilt>
+          <p class="badge">Most Popular</p>
+          <p class="plan">3 Months</p>
+          <p class="price"><span>EUR</span>29.99</p>
+          <ul>
+            <li>Everything in 1 Month</li>
+            <li>Priority processing</li>
+            <li>Best conversion offer</li>
+          </ul>
+          <a class="btn btn-primary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Get Started</a>
+        </article>
+        <article class="price-card glass" data-tilt>
+          <p class="badge alt">Best Value</p>
+          <p class="plan">12 Months</p>
+          <p class="price"><span>EUR</span>49.99</p>
+          <ul>
+            <li>Maximum savings</li>
+            <li>Long-term premium access</li>
+            <li>24/7 assistance</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Get Started</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section-shell final-cta reveal">
+      <p class="eyebrow">Last Step</p>
+      <h2>Your Next Entertainment Experience Begins Here.</h2>
+      <p>Join now and unlock premium streaming in minutes.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://castnowiptv.com/" target="_blank" rel="noreferrer">Instant Access</a>
+        <a class="btn btn-secondary" href="https://api.whatsapp.com/send/?phone=447403632150" target="_blank" rel="noreferrer">Contact on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CastNow IPTV © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

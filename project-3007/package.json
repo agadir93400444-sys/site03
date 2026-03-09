@@ -1,0 +1,9 @@
+﻿{
+  "name": "iptv-landing-3007",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futuristic IPTV landing page on port 3007",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
